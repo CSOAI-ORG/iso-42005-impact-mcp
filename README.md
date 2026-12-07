@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/iso-42005-impact-mcp -->
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/iso-42005-impact-mcp.html)
 
 # Iso 42005 Impact MCP
 mcp-name: io.github.CSOAI-ORG/iso-42005-impact-mcp
@@ -79,8 +78,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
 MIT. By [MEOK AI Labs](https://meok.ai) (CSOAI LTD, UK Companies House 16939677). Not legal advice — pair with qualified counsel for production deployments.
-
-
 
 ## Configuration
 
